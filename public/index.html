@@ -12,6 +12,7 @@
       href="https://cdn.jsdelivr.net/npm/select2@4.0.13/dist/css/select2.min.css"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="./components/page-loader/loader.css">
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
     <!-- Include Select2 JS -->
     <script src="https://cdn.jsdelivr.net/npm/select2@4.0.13/dist/js/select2.min.js"></script>
@@ -24,9 +25,6 @@
     <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
     <!-- Link Stylesheet -->
     <link rel="stylesheet" href="/style.css" />
-    <!-- Link Page loader CSS & JS -->
-    <link rel="stylesheet" href="./components/page-loader/loader.css">
-    <script src="./components/page-loader/loader.js" defer></script>
     <!-- Support xlsx -->
     <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
     <title>URL TraceToEnd</title>
@@ -298,7 +296,8 @@
     </div>
     <!-- Network Status Toast -->
     <div id="network-toast" class="network-toast hidden"></div>
-    <script src="/components/navbar/navbar.js"></script>
+    <script src="./components/page-loader/loader.js"></script>
+    <script src="./components/navbar/navbar.js"></script>
     <script src="app.js"></script>
   </body>
 </html>

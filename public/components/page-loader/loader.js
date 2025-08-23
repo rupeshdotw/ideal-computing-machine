@@ -15,7 +15,7 @@
     loader.innerHTML = `
       <div class="glass-card">
         <div class="spinner"></div>
-        <p class="loading-text">Loading Dashboard, Please Wait...</p>
+        <p class="loading-text">Loading, Please Wait...</p>
       </div>
     `;
     document.body.prepend(loader);
@@ -27,9 +27,9 @@
 
   /**
    * Show loader immediately
-   * @param {string} message
+   * 
    */
-  function showLoader(message = "Loading Dashboard, Please Wait...") {
+  function showLoader(message = "Loading, Please Wait...") {
     injectLoader();
     const loader = document.getElementById("page-loader");
     const text = loader.querySelector(".loading-text");

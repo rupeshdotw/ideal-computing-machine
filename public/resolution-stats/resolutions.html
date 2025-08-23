@@ -6,9 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="google-site-verification" content="asegsNffwXTljUqyu173MU6zcZ0-uSf9heJOXc3K7Jc" />
   <link rel="stylesheet" href="resolutions.css">
-  <!-- Link Page loader CSS & JS -->
-  <link rel="stylesheet" href="./components/page-loader/loader.css">
-  <script src="./components/page-loader/loader.js" defer></script>
+  <link rel="stylesheet" href="../components/page-loader/loader.css">
   <script>
     fetch('/api/auth/me').then(r=>r.json()).then(d=>{ if(!d.user){ location.href='/login'; }});
   </script>
@@ -254,6 +252,7 @@
     // Refresh every 10 seconds
     setInterval(loadStats, 10000);
   </script>
-  <script src="/components/navbar/navbar.js"></script>
+  <script src="../components/page-loader/loader.js"></script>
+  <script src="../components/navbar/navbar.js"></script>
 </body>
 </html>

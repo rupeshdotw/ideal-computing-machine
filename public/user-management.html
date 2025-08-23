@@ -7,9 +7,7 @@
   <meta name="description" content="A powerful and efficient URL resolution web app service that tracks campaign parameters, handles complex redirects, and validates marketing URLs.">
   <title>Manage Users</title>
   <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/5220/5220478.png">
-  <!-- Link Page loader CSS & JS -->
   <link rel="stylesheet" href="./components/page-loader/loader.css">
-  <script src="./components/page-loader/loader.js" defer></script>
   <script>
     fetch('/api/auth/me').then(r=>r.json()).then(d=>{ if(!d.user){ location.href='/login'; } else if(d.user.role!=='Admin'){ location.href='/index.html'; }});
   </script>
@@ -227,6 +225,7 @@
       showNetworkToast("You're back online 🎉", 'online');
     });
   </script>
-  <script src="/components/navbar/navbar.js"></script>
+  <script src="./components/page-loader/loader.js"></script>
+  <script src="./components/navbar/navbar.js" defer></script>
 </body>
 </html>

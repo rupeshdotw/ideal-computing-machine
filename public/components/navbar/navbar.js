@@ -128,7 +128,18 @@
   try {
     const res = await fetch('/api/auth/me');
     const data = await res.json();
+    const user = data?.user;
     const role = data?.user?.role;
+    const name = user?.name || user?.username || 'there';
+
+    // 👋 Insert greeting as first menu item
+    const ul = document.querySelector('#navbar-flyout ul');
+    if (ul) {
+      const li = document.createElement('li');
+      li.className = 'navbar-user-greeting';
+      li.textContent = `👋 Hi ${name}`;
+      ul.insertBefore(li, ul.firstChild);
+    }
 
     if (role === 'Admin') {
       const link = document.getElementById('admin-users-link');

@@ -51,6 +51,31 @@
   padding: 18px 0;
   animation: flyoutIn 0.25s ease-in-out;
   margin-top: 8px;
+  /* ✅ Scroll support */
+  max-height: 70vh;        /* Prevent overflow */
+  overflow-y: auto;        /* Scroll if too tall */
+  overscroll-behavior: contain; /* Prevent scroll chaining */
+  scrollbar-width: thin;   /* For Firefox */
+}
+
+.navbar-flyout::-webkit-scrollbar {
+  width: 4px;
+}
+
+.navbar-flyout::-webkit-scrollbar-thumb {
+  background-color: rgba(99, 102, 241, 0.5);
+  border-radius: 12px;
+}
+
+.navbar-user-greeting {
+  padding: 14px 32px;
+  font-weight: bold;
+  color: #4f46e5;
+  background-color: rgba(99, 102, 241, 0.08);
+  border-radius: 8px;
+  margin-bottom: 6px;
+  cursor: default;
+  user-select: none;
 }
 
 @keyframes flyoutIn {
@@ -72,7 +97,7 @@
 
 .navbar-flyout li {
   margin: 0;
-  padding: 0;
+  /* padding: 0; */
 }
 
 .navbar-flyout a {
